@@ -1,4 +1,4 @@
-package attendancemanager;
+package mission2.attendancemanager;
 
 
 import java.util.Map;

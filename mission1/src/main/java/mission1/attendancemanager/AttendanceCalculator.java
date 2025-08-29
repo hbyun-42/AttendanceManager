@@ -1,9 +1,9 @@
-package attendancemanager;
+package mission1.attendancemanager;
 
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-import static attendancemanager.Attendant.*;
+import static mission1.attendancemanager.Attendant.*;
 
 public class AttendanceCalculator {
     static final int WEEKDAY_POINT = 1;

@@ -1,4 +1,4 @@
-package attendancemanager;
+package mission1.attendancemanager;
 
 import org.junit.jupiter.api.Test;
 

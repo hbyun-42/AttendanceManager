@@ -1,4 +1,4 @@
-package attendancemanager;
+package mission1.attendancemanager;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
@@ -6,8 +6,8 @@ import org.junit.jupiter.api.Test;
 
 import java.util.Map;
 
-import static attendancemanager.Attendant.*;
-import static attendancemanager.AttendanceCalculator.*;
+import static mission1.attendancemanager.Attendant.*;
+import static mission1.attendancemanager.AttendanceCalculator.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 class AttendanceCalculatorTest {
